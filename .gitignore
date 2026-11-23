@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+.venv/
+.direnv/
+*.pyc
+.claude/.last-test-time
+.claude/settings.local.json
+.claude/bin/
+.claude/usage-log/.github-user
