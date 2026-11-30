@@ -2,9 +2,9 @@
   "description": "Google Trends collection and preparation settings for the jobless claims project",
   "source": "Google Trends",
   "keyword": "unemployment benefits",
-  "keyword_type": null,
+  "keyword_type": "Search term",
   "category": "All categories",
-  "search_property": null,
+  "search_property": "Google Web Search",
   "frequency": "weekly",
   "states": {
     "CA": "California",
