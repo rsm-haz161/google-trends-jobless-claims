@@ -1,0 +1,33 @@
+{
+  "description": "Google Trends collection and preparation settings for the jobless claims project",
+  "source": "Google Trends",
+  "keyword": "unemployment benefits",
+  "keyword_type": null,
+  "category": "All categories",
+  "search_property": null,
+  "frequency": "weekly",
+  "states": {
+    "CA": "California",
+    "TX": "Texas",
+    "MI": "Michigan"
+  },
+  "periods": {
+    "pre_pandemic": {
+      "suggested_query_start": "2015-12-27",
+      "suggested_query_end": "2020-01-04",
+      "sample_years": "2016-2019",
+      "suggested_training_week_start": ["2016-01-03", "2018-12-23"],
+      "suggested_test_week_start": ["2018-12-30", "2019-12-29"]
+    },
+    "post_pandemic": {
+      "suggested_query_start": "2021-12-26",
+      "suggested_query_end": "2026-01-03",
+      "sample_years": "2022-2025",
+      "suggested_training_week_start": ["2022-01-02", "2024-12-22"],
+      "suggested_test_week_start": ["2024-12-29", "2025-12-28"]
+    }
+  },
+  "raw_file_pattern": "raw/{state}_unemployment_benefits_{sample_years}.csv",
+  "download_date": "2026-11-30",
+  "forecast_timing": null
+}
