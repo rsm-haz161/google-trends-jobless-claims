@@ -27,7 +27,8 @@
       "suggested_test_week_start": ["2024-12-29", "2025-12-28"]
     }
   },
-  "raw_file_pattern": "raw/{state}_unemployment_benefits_{sample_years}.csv",
-  "download_date": "2026-11-30",
+  "raw_file_pattern": "raw/{state}_ub_{sample_years}.csv",
+  "raw_data_download_date": "2026-11-25",
+  "robustness_test_data_download_date": "2026-11-30",
   "forecast_timing": null
 }
