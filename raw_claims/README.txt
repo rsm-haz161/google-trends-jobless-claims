@@ -1,0 +1,1 @@
+Original FRED CSVs supplied by the project member on December 1, 2026 (Pacific time). Exact original retrieval time not independently verified. Files are unchanged. Sources and SHA-256 hashes: ../results/claims_sources.csv.

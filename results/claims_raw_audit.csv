@@ -1,0 +1,4 @@
+state,series_id,n,start,end,missing_calendar_weeks,missing_values,nonpositive,noninteger
+CA,CAICLAIMS,523,2016-01-02,2026-01-03,0,0,0,0
+TX,TXICLAIMS,523,2016-01-02,2026-01-03,0,0,0,0
+MI,MIICLAIMS,523,2016-01-02,2026-01-03,0,0,0,0

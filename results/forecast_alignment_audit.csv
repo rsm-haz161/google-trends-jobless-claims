@@ -1,0 +1,13 @@
+run,state,period,master_rows,boundary_context,formal_rows,excluded_formal_lag_history,model_rows,train_rows,test_rows,missing_model_values,first_target_week_end,last_target_week_end
+main,CA,post_pandemic,210,1,209,1,208,155,53,0,2022-01-15,2026-01-03
+main,CA,pre_pandemic,210,1,209,1,208,155,53,0,2016-01-16,2020-01-04
+main,MI,post_pandemic,210,1,209,1,208,155,53,0,2022-01-15,2026-01-03
+main,MI,pre_pandemic,210,1,209,1,208,155,53,0,2016-01-16,2020-01-04
+main,TX,post_pandemic,210,1,209,1,208,155,53,0,2022-01-15,2026-01-03
+main,TX,pre_pandemic,210,1,209,1,208,155,53,0,2016-01-16,2020-01-04
+robustness,CA,post_pandemic,210,1,209,1,208,155,53,0,2022-01-15,2026-01-03
+robustness,CA,pre_pandemic,210,1,209,1,208,155,53,0,2016-01-16,2020-01-04
+robustness,MI,post_pandemic,210,1,209,1,208,155,53,0,2022-01-15,2026-01-03
+robustness,MI,pre_pandemic,210,1,209,1,208,155,53,0,2016-01-16,2020-01-04
+robustness,TX,post_pandemic,210,1,209,1,208,155,53,0,2022-01-15,2026-01-03
+robustness,TX,pre_pandemic,210,1,209,1,208,155,53,0,2016-01-16,2020-01-04

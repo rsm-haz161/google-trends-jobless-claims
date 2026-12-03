@@ -1,0 +1,4 @@
+state,series_id,url,file,source,sha256
+CA,CAICLAIMS,https://fred.stlouisfed.org/graph/fredgraph.csv?id=CAICLAIMS&cosd=2016-01-02&coed=2026-01-03,raw_claims/CAICLAIMS.csv,existing local CSV (retrieval date not independently verified),1c941389c0e29d55496af7eaad82cf33ca105f410571ea633846d3b9500e2d08
+TX,TXICLAIMS,https://fred.stlouisfed.org/graph/fredgraph.csv?id=TXICLAIMS&cosd=2016-01-02&coed=2026-01-03,raw_claims/TXICLAIMS.csv,existing local CSV (retrieval date not independently verified),8b2ee20f0aa510c156178113bd0c069748db8745b40228860a205ebe21dfff98
+MI,MIICLAIMS,https://fred.stlouisfed.org/graph/fredgraph.csv?id=MIICLAIMS&cosd=2016-01-02&coed=2026-01-03,raw_claims/MIICLAIMS.csv,existing local CSV (retrieval date not independently verified),6be525ae0f0b09bd5ea6b8e3cab85fecadb44d7ee725b874e3a602eef0abaff0

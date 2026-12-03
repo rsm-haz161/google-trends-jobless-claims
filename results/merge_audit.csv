@@ -1,0 +1,13 @@
+run,state,period,rows,formal_rows,unmatched,missing_claims,nonpositive,missing_log,flagged
+main,CA,post_pandemic,210,209,0,0,0,0,5
+main,CA,pre_pandemic,210,209,0,0,0,0,5
+main,MI,post_pandemic,210,209,0,0,0,0,11
+main,MI,pre_pandemic,210,209,0,0,0,0,12
+main,TX,post_pandemic,210,209,0,0,0,0,14
+main,TX,pre_pandemic,210,209,0,0,0,0,5
+robustness,CA,post_pandemic,210,209,0,0,0,0,5
+robustness,CA,pre_pandemic,210,209,0,0,0,0,5
+robustness,MI,post_pandemic,210,209,0,0,0,0,11
+robustness,MI,pre_pandemic,210,209,0,0,0,0,12
+robustness,TX,post_pandemic,210,209,0,0,0,0,14
+robustness,TX,pre_pandemic,210,209,0,0,0,0,5

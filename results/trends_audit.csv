@@ -1,0 +1,13 @@
+run,state,period,source_file,n,start,end,missing,duplicates,zeros,minimum,maximum,train,test,boundary,cross_year_weeks
+main,CA,pre_pandemic,raw/CA_ub_2016_2019.csv,210,2015-12-27,2019-12-29,0,0,0,39,100,156,53,1,4
+main,CA,post_pandemic,raw/CA_ub_2022_2025.csv,210,2021-12-26,2025-12-28,0,0,0,40,100,156,53,1,4
+main,TX,pre_pandemic,raw/TX_ub_2016_2019.csv,210,2015-12-27,2019-12-29,0,0,0,18,100,156,53,1,4
+main,TX,post_pandemic,raw/TX_ub_2022_2025.csv,210,2021-12-26,2025-12-28,0,0,0,44,100,156,53,1,4
+main,MI,pre_pandemic,raw/MI_ub_2016_2019.csv,210,2015-12-27,2019-12-29,0,0,12,0,100,156,53,1,4
+main,MI,post_pandemic,raw/MI_ub_2022_2025.csv,210,2021-12-26,2025-12-28,0,0,0,19,100,156,53,1,4
+robustness,CA,pre_pandemic,raw_robustness_test/CA_ub_2016_2019.csv,210,2015-12-27,2019-12-29,0,0,0,41,100,156,53,1,4
+robustness,CA,post_pandemic,raw_robustness_test/CA_ub_2022_2025.csv,210,2021-12-26,2025-12-28,0,0,0,39,100,156,53,1,4
+robustness,TX,pre_pandemic,raw_robustness_test/TX_ub_2016_2019.csv,210,2015-12-27,2019-12-29,0,0,0,18,100,156,53,1,4
+robustness,TX,post_pandemic,raw_robustness_test/TX_ub_2022_2025.csv,210,2021-12-26,2025-12-28,0,0,0,44,100,156,53,1,4
+robustness,MI,pre_pandemic,raw_robustness_test/MI_ub_2016_2019.csv,210,2015-12-27,2019-12-29,0,0,17,0,100,156,53,1,4
+robustness,MI,post_pandemic,raw_robustness_test/MI_ub_2022_2025.csv,210,2021-12-26,2025-12-28,0,0,1,0,100,156,53,1,4

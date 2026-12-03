@@ -1,0 +1,15 @@
+{
+  "status": "adopted working specification at data owner's instruction; not separately confirmed by other team members",
+  "target": "log_claims for target reference week t ending Saturday",
+  "forecast_origin": "nominal Thursday of target reference week t, after the regularly scheduled weekly claims release (normally 08:30 America/New_York)",
+  "actual_release_calendar_verified": false,
+  "forecast_origin_offset_days_from_week_end": -2,
+  "google_trends_lag_weeks": 1,
+  "claims_lag_weeks": 2,
+  "lag_scope": "within state and period only; require exact calendar week differences",
+  "boundary_policy": "retain initial boundary week as lag context; exclude as target; omit first training target in each state-period because lag 2 is unavailable within group",
+  "evaluation": "retrospective rolling-origin one-reference-week-ahead forecast; not strict real-time or fixed multi-step forecast",
+  "baseline_predictors": ["log_claims_lag2"],
+  "augmented_predictors": ["log_claims_lag2", "GT_lag1"],
+  "caveat": "historical data vintages, Trends publication timestamps, normalization and exact claims release dates are not verified; delays and revisions can affect availability"
+}
