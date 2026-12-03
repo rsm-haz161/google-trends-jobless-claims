@@ -1,0 +1,30 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.551
+Model:                            OLS   Adj. R-squared:                  0.539
+Method:                 Least Squares   F-statistic:                     46.05
+Date:                Wed, 02 Dec 2026   Prob (F-statistic):           3.43e-25
+Time:                        01:56:39   Log-Likelihood:                 276.26
+No. Observations:                 155   AIC:                            -542.5
+Df Residuals:                     150   BIC:                            -527.3
+Df Model:                           4                                         
+Covariance Type:            nonrobust                                         
+================================================================================
+                   coef    std err          t      P>|t|      [0.025      0.975]
+--------------------------------------------------------------------------------
+const            3.9049      0.742      5.260      0.000       2.438       5.372
+y_lag1           0.6824      0.060     11.305      0.000       0.563       0.802
+gt_CA_z_lag1     0.0014      0.004      0.331      0.741      -0.007       0.010
+gt_TX_z_lag1     0.0064      0.004      1.585      0.115      -0.002       0.014
+gt_MI_z_lag1    -0.0022      0.004     -0.568      0.571      -0.010       0.005
+==============================================================================
+Omnibus:                       11.390   Durbin-Watson:                   2.266
+Prob(Omnibus):                  0.003   Jarque-Bera (JB):               11.956
+Skew:                           0.585   Prob(JB):                      0.00253
+Kurtosis:                       3.696   Cond. No.                     2.76e+03
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 2.76e+03. This might indicate that there are
+strong multicollinearity or other numerical problems.

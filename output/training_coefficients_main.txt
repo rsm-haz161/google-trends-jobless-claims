@@ -1,0 +1,368 @@
+Training-window OLS estimates  (main download)
+
+
+============================================================
+  CA  pre_pandemic
+============================================================
+
+-- AR benchmark --
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:      target_log_claims   R-squared:                       0.127
+Model:                            OLS   Adj. R-squared:                  0.121
+Method:                 Least Squares   F-statistic:                     22.26
+Date:                Thu, 03 Dec 2026   Prob (F-statistic):           5.33e-06
+Time:                        22:47:19   Log-Likelihood:                 96.760
+No. Observations:                 155   AIC:                            -189.5
+Df Residuals:                     153   BIC:                            -183.4
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+===================================================================================
+                      coef    std err          t      P>|t|      [0.025      0.975]
+-----------------------------------------------------------------------------------
+const               6.9052      0.796      8.676      0.000       5.333       8.478
+log_claims_lag2     0.3522      0.075      4.718      0.000       0.205       0.500
+==============================================================================
+Omnibus:                       29.658   Durbin-Watson:                   1.364
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               60.949
+Skew:                           0.848   Prob(JB):                     5.82e-14
+Kurtosis:                       5.561   Cond. No.                         817.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+-- ARX (GT-augmented) --
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:      target_log_claims   R-squared:                       0.129
+Model:                            OLS   Adj. R-squared:                  0.117
+Method:                 Least Squares   F-statistic:                     11.23
+Date:                Thu, 03 Dec 2026   Prob (F-statistic):           2.82e-05
+Time:                        22:47:19   Log-Likelihood:                 96.918
+No. Observations:                 155   AIC:                            -187.8
+Df Residuals:                     152   BIC:                            -178.7
+Df Model:                           2                                         
+Covariance Type:            nonrobust                                         
+===================================================================================
+                      coef    std err          t      P>|t|      [0.025      0.975]
+-----------------------------------------------------------------------------------
+const               6.9913      0.813      8.604      0.000       5.386       8.597
+log_claims_lag2     0.3396      0.078      4.344      0.000       0.185       0.494
+GT_lag1             0.0007      0.001      0.557      0.579      -0.002       0.003
+==============================================================================
+Omnibus:                       27.765   Durbin-Watson:                   1.374
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               53.536
+Skew:                           0.821   Prob(JB):                     2.37e-12
+Kurtosis:                       5.365   Cond. No.                     5.44e+03
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 5.44e+03. This might indicate that there are
+strong multicollinearity or other numerical problems.
+
+============================================================
+  CA  post_pandemic
+============================================================
+
+-- AR benchmark --
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:      target_log_claims   R-squared:                       0.220
+Model:                            OLS   Adj. R-squared:                  0.215
+Method:                 Least Squares   F-statistic:                     43.18
+Date:                Thu, 03 Dec 2026   Prob (F-statistic):           7.39e-10
+Time:                        22:47:19   Log-Likelihood:                 137.21
+No. Observations:                 155   AIC:                            -270.4
+Df Residuals:                     153   BIC:                            -264.3
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+===================================================================================
+                      coef    std err          t      P>|t|      [0.025      0.975]
+-----------------------------------------------------------------------------------
+const               5.8118      0.740      7.852      0.000       4.349       7.274
+log_claims_lag2     0.4555      0.069      6.571      0.000       0.319       0.592
+==============================================================================
+Omnibus:                       24.794   Durbin-Watson:                   1.467
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               33.729
+Skew:                           0.909   Prob(JB):                     4.74e-08
+Kurtosis:                       4.384   Cond. No.                         988.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+-- ARX (GT-augmented) --
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:      target_log_claims   R-squared:                       0.225
+Model:                            OLS   Adj. R-squared:                  0.215
+Method:                 Least Squares   F-statistic:                     22.08
+Date:                Thu, 03 Dec 2026   Prob (F-statistic):           3.83e-09
+Time:                        22:47:19   Log-Likelihood:                 137.71
+No. Observations:                 155   AIC:                            -269.4
+Df Residuals:                     152   BIC:                            -260.3
+Df Model:                           2                                         
+Covariance Type:            nonrobust                                         
+===================================================================================
+                      coef    std err          t      P>|t|      [0.025      0.975]
+-----------------------------------------------------------------------------------
+const               6.0139      0.768      7.831      0.000       4.497       7.531
+log_claims_lag2     0.4310      0.074      5.856      0.000       0.286       0.576
+GT_lag1             0.0010      0.001      0.989      0.324      -0.001       0.003
+==============================================================================
+Omnibus:                       25.870   Durbin-Watson:                   1.469
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               35.834
+Skew:                           0.934   Prob(JB):                     1.65e-08
+Kurtosis:                       4.435   Cond. No.                     5.57e+03
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 5.57e+03. This might indicate that there are
+strong multicollinearity or other numerical problems.
+
+============================================================
+  MI  pre_pandemic
+============================================================
+
+-- AR benchmark --
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:      target_log_claims   R-squared:                       0.417
+Model:                            OLS   Adj. R-squared:                  0.414
+Method:                 Least Squares   F-statistic:                     109.6
+Date:                Thu, 03 Dec 2026   Prob (F-statistic):           1.10e-19
+Time:                        22:47:19   Log-Likelihood:                -36.015
+No. Observations:                 155   AIC:                             76.03
+Df Residuals:                     153   BIC:                             82.12
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+===================================================================================
+                      coef    std err          t      P>|t|      [0.025      0.975]
+-----------------------------------------------------------------------------------
+const               3.2391      0.546      5.929      0.000       2.160       4.318
+log_claims_lag2     0.6380      0.061     10.471      0.000       0.518       0.758
+==============================================================================
+Omnibus:                        7.133   Durbin-Watson:                   1.083
+Prob(Omnibus):                  0.028   Jarque-Bera (JB):                6.831
+Skew:                           0.496   Prob(JB):                       0.0329
+Kurtosis:                       3.271   Cond. No.                         201.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+-- ARX (GT-augmented) --
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:      target_log_claims   R-squared:                       0.437
+Model:                            OLS   Adj. R-squared:                  0.429
+Method:                 Least Squares   F-statistic:                     58.92
+Date:                Thu, 03 Dec 2026   Prob (F-statistic):           1.14e-19
+Time:                        22:47:19   Log-Likelihood:                -33.412
+No. Observations:                 155   AIC:                             72.82
+Df Residuals:                     152   BIC:                             81.95
+Df Model:                           2                                         
+Covariance Type:            nonrobust                                         
+===================================================================================
+                      coef    std err          t      P>|t|      [0.025      0.975]
+-----------------------------------------------------------------------------------
+const               3.4820      0.549      6.338      0.000       2.397       4.567
+log_claims_lag2     0.5944      0.063      9.422      0.000       0.470       0.719
+GT_lag1             0.0033      0.001      2.278      0.024       0.000       0.006
+==============================================================================
+Omnibus:                       11.851   Durbin-Watson:                   1.103
+Prob(Omnibus):                  0.003   Jarque-Bera (JB):               12.260
+Skew:                           0.653   Prob(JB):                      0.00218
+Kurtosis:                       3.440   Cond. No.                     1.10e+03
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 1.1e+03. This might indicate that there are
+strong multicollinearity or other numerical problems.
+
+============================================================
+  MI  post_pandemic
+============================================================
+
+-- AR benchmark --
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:      target_log_claims   R-squared:                       0.289
+Model:                            OLS   Adj. R-squared:                  0.284
+Method:                 Least Squares   F-statistic:                     62.19
+Date:                Thu, 03 Dec 2026   Prob (F-statistic):           5.49e-13
+Time:                        22:47:19   Log-Likelihood:                -35.389
+No. Observations:                 155   AIC:                             74.78
+Df Residuals:                     153   BIC:                             80.86
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+===================================================================================
+                      coef    std err          t      P>|t|      [0.025      0.975]
+-----------------------------------------------------------------------------------
+const               4.1789      0.598      6.984      0.000       2.997       5.361
+log_claims_lag2     0.5300      0.067      7.886      0.000       0.397       0.663
+==============================================================================
+Omnibus:                       17.590   Durbin-Watson:                   1.234
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               19.899
+Skew:                           0.810   Prob(JB):                     4.78e-05
+Kurtosis:                       3.676   Cond. No.                         219.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+-- ARX (GT-augmented) --
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:      target_log_claims   R-squared:                       0.296
+Model:                            OLS   Adj. R-squared:                  0.286
+Method:                 Least Squares   F-statistic:                     31.90
+Date:                Thu, 03 Dec 2026   Prob (F-statistic):           2.70e-12
+Time:                        22:47:19   Log-Likelihood:                -34.662
+No. Observations:                 155   AIC:                             75.32
+Df Residuals:                     152   BIC:                             84.45
+Df Model:                           2                                         
+Covariance Type:            nonrobust                                         
+===================================================================================
+                      coef    std err          t      P>|t|      [0.025      0.975]
+-----------------------------------------------------------------------------------
+const               4.2802      0.603      7.093      0.000       3.088       5.472
+log_claims_lag2     0.5066      0.070      7.248      0.000       0.368       0.645
+GT_lag1             0.0022      0.002      1.197      0.233      -0.001       0.006
+==============================================================================
+Omnibus:                       18.316   Durbin-Watson:                   1.222
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               21.048
+Skew:                           0.817   Prob(JB):                     2.69e-05
+Kurtosis:                       3.767   Cond. No.                     1.29e+03
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 1.29e+03. This might indicate that there are
+strong multicollinearity or other numerical problems.
+
+============================================================
+  TX  pre_pandemic
+============================================================
+
+-- AR benchmark --
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:      target_log_claims   R-squared:                       0.129
+Model:                            OLS   Adj. R-squared:                  0.123
+Method:                 Least Squares   F-statistic:                     22.64
+Date:                Thu, 03 Dec 2026   Prob (F-statistic):           4.48e-06
+Time:                        22:47:19   Log-Likelihood:                 20.545
+No. Observations:                 155   AIC:                            -37.09
+Df Residuals:                     153   BIC:                            -31.00
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+===================================================================================
+                      coef    std err          t      P>|t|      [0.025      0.975]
+-----------------------------------------------------------------------------------
+const               6.1742      0.721      8.566      0.000       4.750       7.598
+log_claims_lag2     0.3568      0.075      4.758      0.000       0.209       0.505
+==============================================================================
+Omnibus:                      161.896   Durbin-Watson:                   1.277
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):             4121.915
+Skew:                           3.795   Prob(JB):                         0.00
+Kurtosis:                      27.096   Cond. No.                         409.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+-- ARX (GT-augmented) --
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:      target_log_claims   R-squared:                       0.275
+Model:                            OLS   Adj. R-squared:                  0.265
+Method:                 Least Squares   F-statistic:                     28.76
+Date:                Thu, 03 Dec 2026   Prob (F-statistic):           2.56e-11
+Time:                        22:47:19   Log-Likelihood:                 34.719
+No. Observations:                 155   AIC:                            -63.44
+Df Residuals:                     152   BIC:                            -54.31
+Df Model:                           2                                         
+Covariance Type:            nonrobust                                         
+===================================================================================
+                      coef    std err          t      P>|t|      [0.025      0.975]
+-----------------------------------------------------------------------------------
+const               7.4743      0.701     10.668      0.000       6.090       8.859
+log_claims_lag2     0.1904      0.075      2.540      0.012       0.042       0.339
+GT_lag1             0.0074      0.001      5.523      0.000       0.005       0.010
+==============================================================================
+Omnibus:                      147.623   Durbin-Watson:                   1.479
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):             3410.930
+Skew:                           3.306   Prob(JB):                         0.00
+Kurtosis:                      25.010   Cond. No.                     1.94e+03
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 1.94e+03. This might indicate that there are
+strong multicollinearity or other numerical problems.
+
+============================================================
+  TX  post_pandemic
+============================================================
+
+-- AR benchmark --
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:      target_log_claims   R-squared:                       0.069
+Model:                            OLS   Adj. R-squared:                  0.063
+Method:                 Least Squares   F-statistic:                     11.31
+Date:                Thu, 03 Dec 2026   Prob (F-statistic):           0.000976
+Time:                        22:47:19   Log-Likelihood:                 49.032
+No. Observations:                 155   AIC:                            -94.06
+Df Residuals:                     153   BIC:                            -87.98
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+===================================================================================
+                      coef    std err          t      P>|t|      [0.025      0.975]
+-----------------------------------------------------------------------------------
+const               6.9991      0.781      8.956      0.000       5.455       8.543
+log_claims_lag2     0.2727      0.081      3.362      0.001       0.112       0.433
+==============================================================================
+Omnibus:                       29.590   Durbin-Watson:                   1.320
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              195.062
+Skew:                           0.337   Prob(JB):                     4.39e-43
+Kurtosis:                       8.454   Cond. No.                         534.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+-- ARX (GT-augmented) --
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:      target_log_claims   R-squared:                       0.143
+Model:                            OLS   Adj. R-squared:                  0.132
+Method:                 Least Squares   F-statistic:                     12.68
+Date:                Thu, 03 Dec 2026   Prob (F-statistic):           8.07e-06
+Time:                        22:47:19   Log-Likelihood:                 55.466
+No. Observations:                 155   AIC:                            -104.9
+Df Residuals:                     152   BIC:                            -95.80
+Df Model:                           2                                         
+Covariance Type:            nonrobust                                         
+===================================================================================
+                      coef    std err          t      P>|t|      [0.025      0.975]
+-----------------------------------------------------------------------------------
+const               7.7169      0.778      9.922      0.000       6.180       9.254
+log_claims_lag2     0.1641      0.084      1.963      0.052      -0.001       0.329
+GT_lag1             0.0052      0.001      3.627      0.000       0.002       0.008
+==============================================================================
+Omnibus:                       22.414   Durbin-Watson:                   1.430
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              122.841
+Skew:                           0.072   Prob(JB):                     2.12e-27
+Kurtosis:                       7.359   Cond. No.                     3.66e+03
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 3.66e+03. This might indicate that there are
+strong multicollinearity or other numerical problems.
